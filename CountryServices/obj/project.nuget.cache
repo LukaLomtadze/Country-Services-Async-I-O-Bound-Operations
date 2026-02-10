@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "mG4f+xy6Fqs=",
+  "success": true,
+  "projectFilePath": "/Users/lukalomtadze/Desktop/Country-Services/CountryServices/CountryServices.csproj",
+  "expectedPackageFiles": [
+    "/Users/lukalomtadze/.nuget/packages/stylecop.analyzers/1.1.118/stylecop.analyzers.1.1.118.nupkg.sha512",
+    "/Users/lukalomtadze/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/lukalomtadze/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
